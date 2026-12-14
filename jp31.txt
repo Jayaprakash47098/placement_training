@@ -1,0 +1,39 @@
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+      Scanner sc =new Scanner(System.in);
+      System.out.print("Enter number:");
+      int n=sc.nextInt();
+      int max[][]=new int[n][n];
+      int r,c,num=1;
+      for(r=0;r<(n+1)/2;r++){
+        for(c=r;c<n-r;c++){
+          max[r][c]=num++;
+        }
+        for(c=r+1;c<n-r;c++) 
+        {
+        max[c][n-r-1] = num++;
+        }
+        for(c=n-r-2;c>=r;c--) 
+        {
+        max[n-r-1][c] = num++;
+        }
+        
+        for(c=n-r-2;c>r;c--) 
+        {
+        max[c][r] = num++;
+        }
+      }
+      
+
+          for(int i = 0;i<n;i++)
+            {
+            for(int j=0;j<n;j++)
+            {
+            System.out.print(max[i][j] +" ");
+            }
+            System.out.println();
+            }
+    }
+}

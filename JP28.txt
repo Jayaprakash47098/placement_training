@@ -1,0 +1,35 @@
+import java.util.*;
+
+public class Jp{
+    public static void main(String[] args) {
+       int[][][] a1 = new int[2][2][2];
+        int[][][] a2 = new int[2][2][2];
+        int[][][] a3 = new int[2][2][2];
+        int a = 10;
+
+        for (int i = 0; i < 2; i++) {
+            for (int j = 0; j < 2; j++) {
+                for (int k = 0; k < 2; k++) {
+                    a1[i][j][k] = a;
+                    a += 10;
+
+                    a2[i][j][k] = a1[i][j][k];
+                    a3[i][j][k] = a1[i][j][k] + a2[i][j][k];
+                }
+            }
+        }
+
+        for (int i = 0; i < 2; i++) {
+            System.out.println("a3[" + i + "]:");
+            for (int j = 0; j < 2; j++) {
+                for (int k = 0; k < 2; k++) {
+                    System.out.print(a3[i][j][k] + " ");
+                    a=a+10;
+                }
+                System.out.println();
+            }
+            System.out.println();
+        }
+        
+    }
+}

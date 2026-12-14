@@ -1,0 +1,41 @@
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+       Scanner sc = new Scanner(System.in);
+		System.out.print("Enter a:");
+		int a=sc.nextInt();
+	    for(int i=0;i<=a;i++){
+		System.out.print(i+",");
+      }
+    }
+}
+_____________________________________________________
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+       Scanner sc = new Scanner(System.in);
+		System.out.print("Enter a:");
+		int a=sc.nextInt();
+    int i=0;
+	    for(;i<=a;){
+		System.out.print(i+",");
+    i++;
+      }
+    }
+}
+________________________________________________________
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+       Scanner sc = new Scanner(System.in);
+		System.out.print("Enter a:");
+		int a=sc.nextInt();
+    int i=0;
+	    for(;i++<a;){
+		System.out.print(i+",");
+      }
+    }
+}

@@ -1,0 +1,9 @@
+public class Main
+{
+	public static void main(String[] args) {
+	    float p= 3.144f;
+	    int r= 100; 
+	    float e =p*r*r;
+		System.out.println(e);
+	}
+}

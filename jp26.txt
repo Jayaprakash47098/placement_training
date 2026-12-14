@@ -1,0 +1,19 @@
+import java.util.*;
+
+public class Jp{
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Enter No: ");
+        int no = sc.nextInt();
+        int a[][]=new int[5][5];
+         System.out.print("enter element:");
+        for (int i = 0; i <= no; i++) {
+            for(int j=0;j<=no;j++){
+             a[i][j]=sc.nextInt();
+           System.out.print(+a[i][j]+" ");
+            }
+            System.out.println("");
+        }
+        
+    }
+}

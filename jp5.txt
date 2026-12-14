@@ -1,0 +1,15 @@
+public class Main
+{
+	public static void main(String[] args) {
+	   int a=60;
+	   int b=13;
+	   int c=a&b;
+           int d=a|b;
+	   System.out.println(c);
+           System.out.println(d);
+           int e=a^b;
+	   System.out.println(e);
+           int f=~a;
+	   System.out.println(f); 
+	}
+}

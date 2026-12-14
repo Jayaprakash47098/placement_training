@@ -1,0 +1,21 @@
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+		System.out.println("Enter number:");
+		int a=sc.nextInt();
+		if(a<10){
+		    System.out.println("Single digit");
+		}
+		if(a>=10 && a<=100){
+		    System.out.println("double digit");
+		}
+		if(a>=100 && a<=1000){
+		    System.out.println("triple digit");
+		}
+		if(a>=1000 && a<=10000){
+		    System.out.println("four digit");
+		}
+	}
+}

@@ -1,0 +1,34 @@
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+		System.out.println("Enter Character:");
+		String a=sc.nextLine();
+		switch(a){
+		    case"jan":
+		    case"feb":
+		    case"dec":
+		        System.out.println(a+" is winter");
+		        break;
+		    case"mar":
+		    case"apr":
+		    case"may":
+		        System.out.println(a+" is summer");
+		        break;
+		    case"jun":
+		    case"jly":
+		    case"aug":
+		    case"sep":
+		        System.out.println(a+" is spring");
+		        break;
+		    case"oct":
+		    case"nov":
+		        System.out.println(a+" is monsoon");
+		        break;
+		        default:
+		        System.out.println(a+" not in season");
+		        break;
+		}
+	}
+}

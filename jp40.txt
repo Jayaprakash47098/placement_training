@@ -1,0 +1,19 @@
+import java.util.ArrayList;
+import java.util.Scanner;
+class Main
+{
+public static void main(String args[])
+{
+Scanner sc=new Scanner(System.in);
+ArrayList<String> Ist=new ArrayList<>();
+Ist.add("AA");
+Ist.add("BB");
+Ist.add("CC");
+Ist.add("DD");
+String[] arr = new String[Ist.size()];
+Ist.toArray(arr); 
+String[] s={"CC","BB","AA","DD", "EE"};
+for(String a:arr)
+System.out.println("Name: " +a);
+}
+}
