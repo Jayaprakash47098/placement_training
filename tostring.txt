@@ -1,0 +1,12 @@
+class Test{
+  public String toString(){
+    String s="hello";
+    return s;
+  }
+}
+class Maian{
+  public static void main(String[]args){
+    Test t=new Test();
+    System.out.println(t);
+  }
+}

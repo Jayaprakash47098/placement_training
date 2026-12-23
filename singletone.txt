@@ -1,0 +1,24 @@
+class Emp {
+    private static Emp e = new Emp();
+
+    private Emp() {}
+
+    public static Emp getReference() {
+        System.out.println("Reference: " + e);
+        return e;
+    }
+
+    public static void method(String dep) {
+        System.out.println("Method for singleton-dep: " + dep);
+    }
+}
+
+public class Main {
+    public static void main(String[] args) {
+        Emp e = Emp.getReference();
+        e.method("sales dept");
+
+        Emp e1 = Emp.getReference();
+        e1.method("purchase dept");
+    }
+}

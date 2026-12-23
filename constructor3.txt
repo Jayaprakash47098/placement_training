@@ -1,0 +1,29 @@
+class Emp
+{
+  String ename;
+  int eno;
+
+  public Emp(){
+    this(1002,"ABC");
+    System.out.println("From default constructor");
+  }
+  public Emp(int eno,String ename)
+  {
+    
+    System.out.println("Emp no:"+eno);
+    System.out.println("Emp name:"+ename);
+    this(200000);
+  } 
+  public Emp(int sal){
+   
+    System.out.println("salary:"+sal);
+  }
+}
+class Main
+{
+public static void main(String args[])
+{
+  Emp e= new Emp();
+  
+}
+}

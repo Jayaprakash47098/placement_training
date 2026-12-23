@@ -1,0 +1,14 @@
+final class Emp{
+  void display(){
+    System.out.println("From method");
+  }
+  class Manager {
+
+  }
+}
+class Main{
+  public static void main(String[]args){
+    Emp e = new Emp();
+    e.display();
+  }
+}

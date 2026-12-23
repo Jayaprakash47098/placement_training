@@ -1,0 +1,28 @@
+ class Emp {
+  String name;
+  public emp(String name){
+    this.name=name;
+  }
+  
+}
+class Manager extends Emp{
+  void display(){
+    String mname;
+    public Manager(String name,String mname){
+      super(name);
+      this.mname=mname;
+      System.out.println("e name:"+name);
+    System.out.println("m name:"+mname);
+    }
+  }
+}
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+      Manager m=new Manager();
+      m.name="ABC";
+      m.mname="XYZ";
+      m.display();
+    }
+}

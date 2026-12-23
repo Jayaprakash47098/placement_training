@@ -1,0 +1,9 @@
+interface print{
+    public int meth(int a);
+}
+class Main{
+    public static void main(String[]args){
+        print p=(num)->num+10;
+        System.out.println(p.meth(10));
+    }
+}
